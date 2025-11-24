@@ -66,3 +66,13 @@ The final model was saved using Joblib:
 churn_model.pkl
 
 This allows the model to be reused without retraining.
+
+
+Dataset
+
+The dataset used for model training and forecasting is publicly available.
+
+Dataset Source: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+ Note: The dataset is not included in this repository due to file size restrictions.  
+ To run this project, please download the dataset from Kaggle and place it inside the /dataset directory.
